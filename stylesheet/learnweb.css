@@ -1,0 +1,66 @@
+/* Reset */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(18, 18, 18);
+    padding: 10px;
+    max-width: 1200px;
+    justify-self: center;
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 5px 20px;
+    color: #fff;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.g-container{
+    position: relative;
+    padding: 20px 20px;
+}
+.g-container1{
+    background-color: rgb(3, 3, 48);
+    position: relative;
+    padding: 20px 20px;
+}
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 45px;
+}
+
+.hi{text-align: center; font-size: 25px; font-weight: bold; color: #fff;}
+.card{gap: 20px;}
+.card h3, h4, .bh{text-align: center; padding: 20px; color: #fff;}
+.card .bg, .bs{text-align: center; margin-bottom: 20px; color: #fff;
+}
+.sg{padding: 10px 16px; margin-bottom: 10px; font-size: 12px; color: #fff;}
+.GS{background-color: blue; margin-left: 5px; padding: 10px 10px; font-size: 12px; margin-top: 10px; color: #fff;}
+.sg1{padding: 6px 10px; margin-bottom: 5px; font-size: 10px; color: #fff;}
+.GS1{background-color: blue; margin-left: 2px; padding: 6px 10px; font-size: 10px; margin-top: 10px; color: #fff;}
+
+.GSS{position: absolute; background-color: blue; padding: 10px 10px; bottom: 10px; margin-top: 20px; margin-bottom:15px; color: #fff;}
+.icon{text-align: center; padding: 15px;}
+.head{text-align: center; color: #fff;}
+.head1{text-align: center;padding: 10px; color: #fff;}
+
+.navbar2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 20px;
+    color: #fff;
+}
+.login{background-color: blue; padding: 8px 8px;}

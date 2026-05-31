@@ -1,0 +1,102 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.card-con{
+    display: flex;
+    gap: 0;
+}
+.card-1{
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+}
+.rect{
+    position: relative;
+    align-self: flex-start;
+}
+.day{
+    position: absolute;
+    bottom: 100px;
+    left: 70px;
+    writing-mode: vertical-rl;
+}
+.g-9{
+    position: absolute;
+    left: 150px;
+    top: 160px;
+}
+.exa{
+    position: absolute;
+    top: 40px;
+    left: 150px;
+}
+.g-10{
+    position: absolute;
+    top: 80px;
+    left: 60px;
+}
+.card-2 .mask{
+    position: relative;
+    align-self: flex-end;
+    width: 850px;
+}
+.elli{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.vec{
+    position: absolute;
+    width: 30px;
+    height: 20px;
+    top: 40px;
+    right: 40px;
+}
+.frame-1{
+    width: 1535px;
+}
+.frame-3{
+    width: 1400px;
+    padding: 120px;
+}
+.g-27{
+    width: 1535px;
+    margin-right: 30px;
+}
+.frame-4{
+    width: 1380px;
+    margin-left: 150px;
+    margin-top: 100px;
+    margin-bottom: 50px;
+}
+.g-703{
+    width: 1535px;
+}
+.g-39{
+    width: 1535px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+}
+.frame-35{
+    width: 1300px;
+    margin-left: 150px;
+    margin-right: 100px;
+}
+.g-5751{
+    width: 1300px;
+    margin-left: 150px;
+    margin-right: 100px;
+    margin-top: 100px;
+}
+.g-5756{
+    width: 1300px;
+    margin-left: 150px;
+    margin-right: 100px;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+.g-166{
+    width: 1535px;
+}
